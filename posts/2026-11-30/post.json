@@ -1,0 +1,127 @@
+{
+  "data": "2026-11-30",
+  "hora": "18:00",
+  "formato": "carrossel",
+  "publico": "empresas",
+  "tema": "Quanto custa uma contratação errada",
+  "foto": {
+    "busca": "empty desk and chair in quiet office",
+    "alt": "Mesa e cadeira vazias num escritório silencioso"
+  },
+  "telas": [
+    {
+      "tipo": "capa",
+      "titulo": "Contratar errado custa mais que o *salário*.",
+      "subtitulo": "Faça a conta antes da próxima vaga: o que entra no prejuízo de uma troca.",
+      "posicao": "center"
+    },
+    {
+      "tipo": "numero",
+      "num": "01",
+      "titulo": "Errar na contratação é comum",
+      "destaque": "90%",
+      "complemento": "dos diretores de RH",
+      "icones": {
+        "total": 10,
+        "cheios": 9
+      },
+      "legenda": "Brasil · pesquisa da Robert Half de 2014, com 100 diretores brasileiros",
+      "texto": "Já contrataram alguém que não atendeu às expectativas. O impacto mais citado foi a perda de produtividade (51%)."
+    },
+    {
+      "tipo": "comparativo",
+      "num": "02",
+      "titulo": "O que aparece e o que some",
+      "a": {
+        "rotulo": "Na planilha",
+        "sub": "Diretos",
+        "itens": [
+          "Salário e encargos",
+          "Anúncios e testes",
+          "Verbas da rescisão"
+        ]
+      },
+      "b": {
+        "rotulo": "Fora dela",
+        "sub": "Indiretos",
+        "itens": [
+          "Horas do gestor",
+          "Retrabalho",
+          "Equipe sobrecarregada"
+        ]
+      },
+      "texto": "O prejuízo vai além do que a rescisão mostra.",
+      "nota": "Na dispensa sem justa causa, a empresa deposita 40% do total depositado no FGTS do contrato (Lei 8.036/1990, art. 18, § 1º)."
+    },
+    {
+      "tipo": "esquema",
+      "num": "03",
+      "titulo": "O ciclo que se repete",
+      "nos": [
+        "Recrutar",
+        "Treinar",
+        "Desligar",
+        "Recomeçar"
+      ],
+      "destaque": "Cada volta consome dinheiro e horas do gestor",
+      "texto": "Quando a contratação falha, anúncio, entrevistas e integração precisam ser feitos de novo."
+    },
+    {
+      "tipo": "numero",
+      "num": "04",
+      "titulo": "Na liderança, pesa mais",
+      "destaque": "30%",
+      "complemento": "do salário anual",
+      "legenda": "Mínimo estimado para erro em cargo executivo · LHH, via Forbes (mai/2026)",
+      "texto": "É só o custo direto, com encargos e benefícios. Produtividade perdida fica fora dessa conta."
+    },
+    {
+      "tipo": "linha_tempo",
+      "num": "05",
+      "titulo": "Faça a sua conta",
+      "passos": [
+        {
+          "quando": "Passo 1",
+          "texto": "Some o gasto para recrutar e integrar."
+        },
+        {
+          "quando": "Passo 2",
+          "texto": "Some salário, encargos e rescisão."
+        },
+        {
+          "quando": "Passo 3",
+          "texto": "Estime as horas do gestor e da equipe."
+        }
+      ],
+      "texto": "O total mostra quanto vale investir no processo seletivo."
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "A contratação mais cara é a que se *repete*.",
+      "texto": "Tempo para definir o perfil e avaliar bem sai mais barato do que refazer tudo.",
+      "cta": "Salve e mostre para o sócio.",
+      "fontes": "Robert Half, via Jornal Contábil (2015) · LHH, via Forbes (mai/2026) · Vagas.com · Lei 8.036/1990, art. 18, § 1º."
+    }
+  ],
+  "legenda": "Contratar errado custa mais que o salário. Faça a conta.\n\nQuando uma contratação não funciona, a empresa não perde só o que pagou de salário. Perde o que gastou para recrutar e treinar, paga a rescisão e ainda recomeça o processo do zero, com a equipe cobrindo a vaga. Na dispensa sem justa causa, por exemplo, a lei exige o depósito de 40% sobre o total depositado no FGTS durante o contrato (Lei 8.036/1990, art. 18, § 1º).\n\nEm cargos de liderança, a consultoria LHH estima, com dados da sua base de clientes no Brasil, que o erro custa pelo menos 30% do salário anual só em custos diretos (Forbes, maio de 2026).\n\nNo carrossel, separei os custos que aparecem na planilha, os que ficam fora dela e um roteiro de três passos para você calcular o seu.\n\nSalve e mostre para o sócio. Com a conta na mão, a conversa sobre investir no processo seletivo muda de tom.",
+  "hashtags": "#rh #recrutamentoeselecao #gestaodepessoas #contratacao #empreendedorismo",
+  "alt": "Capa: mesa e cadeira vazias num escritório silencioso, com o título 'Contratar errado custa mais que o salário'.",
+  "fontes": [
+    {
+      "titulo": "Forbes Brasil, 05/05/2026 (LHH): erro na contratação de executivos",
+      "url": "https://forbes.com.br/carreira/2026/05/erro-na-contratacao-de-executivos-pode-custar-mais-de-30-do-salario-anual/"
+    },
+    {
+      "titulo": "Jornal Contábil, 19/06/2015 (Robert Half, 2014)",
+      "url": "https://jornalcontabil.com.br/noticia/pesquisa-90-dos-diretores-de-rh-brasil-ja-se-equivocaram-na-contratacao/"
+    },
+    {
+      "titulo": "Vagas.com: quanto custa uma contratação errada",
+      "url": "https://www.vagas.com.br/blog/empresas/custo-contratacao-errada/"
+    },
+    {
+      "titulo": "Lei 8.036/1990 compilada (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/LEIS/L8036compilada.htm"
+    }
+  ]
+}

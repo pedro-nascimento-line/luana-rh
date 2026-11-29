@@ -1,0 +1,114 @@
+{
+  "data": "2026-12-01",
+  "hora": "18:00",
+  "formato": "carrossel",
+  "publico": "empresas",
+  "tema": "Por que candidatos desistem no meio do processo seletivo",
+  "foto": {
+    "busca": "row of empty chairs in office waiting area",
+    "alt": "Fileira de cadeiras vazias numa sala de espera de escritório"
+  },
+  "telas": [
+    {
+      "tipo": "capa",
+      "titulo": "Por que o candidato *some* no meio do processo.",
+      "subtitulo": "O que as pesquisas mostram e o que a empresa controla para não perder bons nomes.",
+      "posicao": "center"
+    },
+    {
+      "tipo": "numero",
+      "num": "01",
+      "titulo": "O salário pesa primeiro",
+      "destaque": "44%",
+      "complemento": "desistem pelo salário",
+      "legenda": "Salário abaixo da média do mercado · Sólides, Panorama Empregabilidade 2025",
+      "texto": "E 32% apontam falta de transparência sobre as responsabilidades da vaga.",
+      "acao": "Informe a faixa salarial e as atribuições já no anúncio."
+    },
+    {
+      "tipo": "numero",
+      "num": "02",
+      "titulo": "O silêncio também afasta",
+      "destaque": "77%",
+      "complemento": "já ficaram sem resposta",
+      "legenda": "Depois de entrevistas · Convenia e Opinion Box, 1.211 profissionais (nov-dez/2025)",
+      "texto": "Demora entre etapas e desorganização também aparecem entre os motivos de desistência.",
+      "acao": "Dê retorno em cada etapa, mesmo quando a resposta é não."
+    },
+    {
+      "tipo": "riscados",
+      "num": "03",
+      "titulo": "Automação sem rosto",
+      "evitar": [
+        "Só mensagens automáticas",
+        "Nenhum contato humano",
+        "Pedido de dados sem explicação"
+      ],
+      "usar": [
+        "Um contato humano no início",
+        "Nome de quem conduz",
+        "Etapas explicadas"
+      ],
+      "texto": "Num levantamento da Heach, 47,3% disseram abandonar processos por falta de confiança na IA.",
+      "nota": "1.823 respondentes, via InfoMoney (mai/2026)."
+    },
+    {
+      "tipo": "linha_tempo",
+      "num": "04",
+      "titulo": "Um processo que segura",
+      "passos": [
+        {
+          "quando": "No anúncio",
+          "texto": "Faixa salarial, atribuições e etapas."
+        },
+        {
+          "quando": "Depois de cada etapa",
+          "texto": "Retorno no prazo combinado."
+        },
+        {
+          "quando": "Na decisão",
+          "texto": "Resposta para todos, inclusive os não aprovados."
+        }
+      ],
+      "texto": "Combine prazos e cumpra o combinado."
+    },
+    {
+      "tipo": "antes_depois",
+      "num": "05",
+      "titulo": "Revise a sua última vaga",
+      "antes": {
+        "rotulo": "Hoje",
+        "texto": "Salário a combinar e etapas sem prazo."
+      },
+      "depois": {
+        "rotulo": "Ajuste",
+        "texto": "Faixa salarial no anúncio e prazo de retorno em cada etapa."
+      },
+      "acao": "Pergunte a quem desistiu qual foi o motivo."
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Candidato não some *à toa*.",
+      "texto": "Salário, silêncio e automação sem contato humano estão entre os motivos que as pesquisas apontam.",
+      "cta": "Comente PROCESSO e me conte em que etapa você mais perde candidatos.",
+      "fontes": "Sólides, via Diário do Comércio (mai/2025) · Convenia e Opinion Box (2025) · Heach, via InfoMoney (mai/2026)."
+    }
+  ],
+  "legenda": "Você chamou para entrevista e o candidato sumiu? Tem explicação.\n\nDesistência no meio do processo seletivo raramente é capricho. Três pesquisas recentes ajudam a entender o que acontece do lado de quem se candidata.\n\nNo Panorama Empregabilidade 2025 da Sólides, 44% dos candidatos disseram desistir por salário abaixo da média do mercado. Na pesquisa da Convenia com a Opinion Box, feita com 1.211 profissionais no fim de 2025, 77% contaram que já ficaram sem resposta depois de uma entrevista. E num levantamento da Heach com 1.823 respondentes, 47,3% disseram abandonar processos por falta de confiança na IA usada na seleção.\n\nA boa notícia: quase tudo isso está nas mãos da empresa. No carrossel, mostro o que ajustar no anúncio, no retorno e no contato com quem participa.\n\nComente PROCESSO e me conte em que etapa você mais perde candidatos.",
+  "hashtags": "#recrutamentoeselecao #processoseletivo #rh #gestaodepessoas #experienciadocandidato",
+  "alt": "Capa: fileira de cadeiras vazias numa sala de espera de escritório, com o título 'Por que o candidato some no meio do processo'.",
+  "fontes": [
+    {
+      "titulo": "Diário do Comércio, 07/05/2025 (Sólides, Panorama Empregabilidade 2025)",
+      "url": "https://diariodocomercio.com.br/negocios/salarios-abaixo-media-afastam-candidatos-durante-processo-seletivo/"
+    },
+    {
+      "titulo": "Convenia e Opinion Box: jornada do candidato (2025)",
+      "url": "https://blog.convenia.com.br/pesquisa-jornada-do-candidato/"
+    },
+    {
+      "titulo": "InfoMoney, 01/05/2026 (Heach Recursos Humanos)",
+      "url": "https://www.infomoney.com.br/carreira/ia-recrutamento-candidatos-abandonam-selecao/"
+    }
+  ]
+}

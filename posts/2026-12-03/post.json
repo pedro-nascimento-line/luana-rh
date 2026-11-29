@@ -1,0 +1,134 @@
+{
+  "data": "2026-12-03",
+  "hora": "18:00",
+  "formato": "carrossel",
+  "publico": "profissionais",
+  "tema": "Perguntas difíceis da entrevista e como responder",
+  "foto": {
+    "busca": "hands resting on notebook on wooden table",
+    "alt": "Mãos apoiadas sobre um caderno numa mesa de madeira"
+  },
+  "telas": [
+    {
+      "tipo": "capa",
+      "titulo": "“Fale sobre você” não começa pelo *nome*.",
+      "subtitulo": "Como responder às perguntas que mais travam uma entrevista.",
+      "posicao": "center"
+    },
+    {
+      "tipo": "linha_tempo",
+      "num": "01",
+      "titulo": "Fale um pouco sobre você",
+      "passos": [
+        {
+          "quando": "Hoje",
+          "texto": "Quem você é profissionalmente."
+        },
+        {
+          "quando": "Caminho",
+          "texto": "O que já fez que importa para a vaga."
+        },
+        {
+          "quando": "Próximo passo",
+          "texto": "Por que esta vaga agora."
+        }
+      ],
+      "texto": "De um a dois minutos, sem voltar à infância."
+    },
+    {
+      "tipo": "riscados",
+      "num": "02",
+      "titulo": "Qual o seu maior defeito?",
+      "evitar": [
+        "Sou perfeccionista",
+        "Trabalho demais",
+        "Não tenho defeitos"
+      ],
+      "usar": [
+        "Um ponto real",
+        "Um exemplo",
+        "O que faz para melhorar"
+      ],
+      "texto": "O recrutador quer ver autoconhecimento, não um elogio disfarçado."
+    },
+    {
+      "tipo": "comparativo",
+      "num": "03",
+      "titulo": "Qual a sua pretensão salarial?",
+      "a": {
+        "rotulo": "Valor solto",
+        "itens": [
+          "Número sem pesquisa",
+          "Resposta hesitante"
+        ]
+      },
+      "b": {
+        "rotulo": "Faixa pesquisada",
+        "itens": [
+          "Média da função na sua cidade",
+          "Benefícios na conta"
+        ]
+      },
+      "texto": "Responda com uma faixa, não com um valor único.",
+      "acao": "Se o anúncio traz a faixa, diga se ela serve para você."
+    },
+    {
+      "tipo": "antes_depois",
+      "num": "04",
+      "titulo": "Por que saiu do último emprego?",
+      "antes": {
+        "rotulo": "Evite",
+        "texto": "Criticar a empresa, o gestor ou a equipe."
+      },
+      "depois": {
+        "rotulo": "Prefira",
+        "texto": "O motivo real, com fatos e respeito."
+      },
+      "texto": "Ser demitido não é demérito. Uma história inventada tende a ser descoberta."
+    },
+    {
+      "tipo": "esquema",
+      "num": "05",
+      "titulo": "Por que contratar você?",
+      "nos": [
+        "O que a vaga pede",
+        "O que você já fez",
+        "Como vai contribuir"
+      ],
+      "destaque": "Duas ou três competências, cada uma com um exemplo",
+      "texto": "Fale de você. Não se compare com outros candidatos."
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Ensaiar não é *decorar*.",
+      "texto": "Treine em voz alta com exemplos reais. A segurança vem de conhecer a sua história.",
+      "cta": "Salve antes da próxima entrevista.",
+      "fontes": "Na Prática (jul/2026) · InfoMoney (2019) · Forbes Brasil (2023 e 2024) · Vagas.com."
+    }
+  ],
+  "legenda": "“Fale um pouco sobre você.” A resposta errada começa pelo nome.\n\nO recrutador já tem o seu currículo. Nessa hora, ele quer entender quem você é profissionalmente, o que já fez de relevante para a vaga e para onde quer ir. Um guia publicado pelo Na Prática em julho de 2026 recomenda que essa resposta dure de um a dois minutos.\n\nOutras perguntas costumam travar muita gente. Na pretensão salarial, pesquise a média da função na sua cidade e responda com uma faixa. No maior defeito, frases como “sou perfeccionista” soam ensaiadas: escolha um ponto real e mostre o que você tem feito para melhorar.\n\nNo carrossel, reuni cinco perguntas difíceis e como responder a cada uma, a partir de orientações de recrutadores ouvidos por veículos de carreira.\n\nSalve antes da próxima entrevista e treine as respostas em voz alta.",
+  "hashtags": "#entrevistadeemprego #carreira #empregabilidade #processoseletivo #dicasdecarreira",
+  "alt": "Capa: mãos apoiadas sobre um caderno numa mesa de madeira, com o título 'Fale sobre você não começa pelo nome'.",
+  "fontes": [
+    {
+      "titulo": "Na Prática, 14/07/2026: 10 perguntas mais comuns em entrevista",
+      "url": "https://napratica.org.br/noticias/10-perguntas-mais-comuns-em-entrevista-de-emprego-em-2026-e-como-responder"
+    },
+    {
+      "titulo": "InfoMoney, 24/06/2019: 7 perguntas clássicas de entrevista",
+      "url": "https://www.infomoney.com.br/carreira/7-perguntas-classicas-de-entrevistas-de-emprego-que-candidatos-respondem-errado/"
+    },
+    {
+      "titulo": "Forbes Brasil, 16/07/2024: pretensão salarial",
+      "url": "https://forbes.com.br/carreira/2024/07/a-pergunta-que-pode-definir-sua-carreira-como-responder-qual-a-sua-pretensao-salarial/"
+    },
+    {
+      "titulo": "Forbes Brasil, 04/08/2023: maior defeito",
+      "url": "https://forbes.com.br/carreira/2023/08/como-responder-qual-e-o-seu-maior-defeito-em-uma-entrevista-de-emprego/"
+    },
+    {
+      "titulo": "Vagas.com: pretensão salarial",
+      "url": "https://www.vagas.com.br/blog/candidatos/qual-sua-pretensao-salarial/"
+    }
+  ]
+}

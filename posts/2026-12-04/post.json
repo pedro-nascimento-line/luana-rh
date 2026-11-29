@@ -1,0 +1,35 @@
+{
+  "data": "2026-12-04",
+  "hora": "12:00",
+  "formato": "post",
+  "publico": "profissionais",
+  "tema": "Mito ou verdade: quem pede demissão perde as férias proporcionais",
+  "foto": null,
+  "telas": [
+    {
+      "tipo": "mito_verdade",
+      "afirmacao": "Quem pede demissão perde as férias proporcionais.",
+      "veredito": "Mito",
+      "explicacao": "Quem pede demissão tem direito às férias proporcionais, mesmo antes de completar 12 meses de empresa.",
+      "base": "Súmula 261 do TST, reafirmada pelo Pleno em agosto de 2025.",
+      "cta": "Salve e envie para quem está pensando em sair."
+    }
+  ],
+  "legenda": "Pediu demissão, perdeu as férias?\n\nMito. Essa dúvida aparece muito quando alguém decide sair. Quem pede demissão tem direito às férias proporcionais ao tempo trabalhado, mesmo que ainda não tenha completado 12 meses de empresa.\n\nÉ o que diz a Súmula 261 do Tribunal Superior do Trabalho: o empregado que se demite antes de completar 12 meses de serviço tem direito a férias proporcionais. Em agosto de 2025, o Pleno do TST reafirmou esse entendimento.\n\nAntes de assinar a rescisão, confira se as férias proporcionais entraram no cálculo. Se tiver dúvida, peça ao RH que mostre como a conta foi feita.\n\nSalve e envie para quem está pensando em sair.\n\nBase: Súmula 261 do TST, reafirmada pelo Pleno do TST em agosto de 2025 (RR 0001221-90.2024.5.13.0001).",
+  "hashtags": "#direitostrabalhistas #ferias #pedidodedemissao #carreira #clt",
+  "alt": "Card com a frase 'Quem pede demissão perde as férias proporcionais' e a resposta: mito.",
+  "fontes": [
+    {
+      "titulo": "TST: teses de reafirmação, Pleno (ago/2025), Súmula 261",
+      "url": "https://www.tst.jus.br/documents/d/guest/pleno-virtual-e-presencial-ago-25-pdf"
+    },
+    {
+      "titulo": "Barbieri Advogados: férias proporcionais com menos de 12 meses",
+      "url": "https://www.barbieriadvogados.com/ferias-proporcionais-para-empregados-com-menos-de-12-meses-tst-confirma-direito/"
+    },
+    {
+      "titulo": "Serasa Experian: férias proporcionais na rescisão",
+      "url": "https://www.serasaexperian.com.br/carreiras/blog-carreiras/ferias-proporcionais-na-rescisao/"
+    }
+  ]
+}
