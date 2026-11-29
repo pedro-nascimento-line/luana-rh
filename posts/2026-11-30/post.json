@@ -6,7 +6,13 @@
   "tema": "Quanto custa uma contratação errada",
   "foto": {
     "busca": "empty desk and chair in quiet office",
-    "alt": "Mesa e cadeira vazias num escritório silencioso"
+    "alt": "Mesa e cadeira vazias num escritório silencioso",
+    "escolhida": {
+      "fonte": "unsplash",
+      "id": "HsMVmGngmWM",
+      "autor": "Jon Tyson",
+      "link": "https://unsplash.com/photos/an-empty-office-desk-in-front-of-a-window-HsMVmGngmWM"
+    }
   },
   "telas": [
     {

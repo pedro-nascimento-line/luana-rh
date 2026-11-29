@@ -6,7 +6,13 @@
   "tema": "Perguntas difíceis da entrevista e como responder",
   "foto": {
     "busca": "hands resting on notebook on wooden table",
-    "alt": "Mãos apoiadas sobre um caderno numa mesa de madeira"
+    "alt": "Mãos apoiadas sobre um caderno numa mesa de madeira",
+    "escolhida": {
+      "fonte": "unsplash",
+      "id": "kA50vHmCxbk",
+      "autor": "Kelly Sikkema",
+      "link": "https://unsplash.com/photos/a-person-typing-on-a-laptop-kA50vHmCxbk"
+    }
   },
   "telas": [
     {

@@ -6,7 +6,13 @@
   "tema": "Por que candidatos desistem no meio do processo seletivo",
   "foto": {
     "busca": "row of empty chairs in office waiting area",
-    "alt": "Fileira de cadeiras vazias numa sala de espera de escritório"
+    "alt": "Fileira de cadeiras vazias numa sala de espera de escritório",
+    "escolhida": {
+      "fonte": "unsplash",
+      "id": "mt6lMbfTKpk",
+      "autor": "Guzman Pixels",
+      "link": "https://unsplash.com/photos/three-chairs-sit-on-a-bench-against-a-wall-mt6lMbfTKpk"
+    }
   },
   "telas": [
     {
