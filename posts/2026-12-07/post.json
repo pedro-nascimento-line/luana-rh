@@ -1,1 +1,148 @@
-{"data": "2026-12-07", "hora": "18:00", "formato": "carrossel", "publico": "empresas", "tema": "Entrevista por competências: perguntas que revelam mais que o currículo", "foto": {"busca": "open notebook and pen on meeting table near window", "alt": "Caderno aberto e caneta sobre uma mesa de reunião, perto de uma janela"}, "telas": [{"tipo": "capa", "titulo": "O currículo mostra o que fez. A entrevista, *como*.", "subtitulo": "Perguntas por competências para decidir com fatos, não com impressão.", "posicao": "center"}, {"tipo": "numero", "num": "01", "titulo": "Estrutura prevê melhor", "destaque": "1º", "complemento": "lugar entre os métodos", "legenda": "Entrevista estruturada · revisão de Sackett e colegas (2022)", "texto": "Numa revisão de estudos de seleção, a entrevista estruturada foi o método que melhor previu o desempenho.", "acao": "Use o mesmo roteiro e os mesmos critérios para todos."}, {"tipo": "esquema", "num": "02", "titulo": "Comece pela vaga", "nos": ["Vaga", "Competências-chave", "Perguntas"], "destaque": "Poucas competências, bem definidas", "texto": "Defina o que a função exige antes de escrever as perguntas. Uma lista longa demais dispersa a avaliação."}, {"tipo": "comparativo", "num": "03", "titulo": "Troque a pergunta", "a": {"rotulo": "Hipotética", "itens": ["“Como você lidaria com um conflito?”", "Pede uma opinião"]}, "b": {"rotulo": "Por competência", "itens": ["“Conte um conflito que você resolveu.”", "Pede um fato real"]}, "texto": "Perguntar sobre o passado mostra o que a pessoa já fez, não o que acha que faria."}, {"tipo": "linha_tempo", "num": "04", "titulo": "Peça a história completa", "passos": [{"quando": "Situação", "texto": "Qual era o contexto?"}, {"quando": "Tarefa", "texto": "O que cabia a você?"}, {"quando": "Ação", "texto": "O que você fez?"}, {"quando": "Resultado", "texto": "O que mudou depois?"}], "texto": "Se a resposta vier no plural, pergunte qual foi a parte da pessoa."}, {"tipo": "riscados", "num": "05", "titulo": "Perguntas que revelam", "rotulo_evitar": "Evite", "rotulo_usar": "Pergunte", "evitar": ["Quais são seus pontos fortes?", "Trabalha bem sob pressão?", "Onde se vê em cinco anos?"], "usar": ["Conte um prazo apertado que cumpriu.", "Fale de um erro e do que fez depois.", "Descreva algo que aprendeu rápido."], "texto": "Pergunta fechada gera resposta pronta. Pedido de exemplo gera fato."}, {"tipo": "antes_depois", "num": "06", "titulo": "Avalie com critério", "antes": {"rotulo": "Impressão", "texto": "“Gostei dele, parece proativo.”"}, "depois": {"rotulo": "Evidência", "texto": "Nota por competência, com o exemplo que a justifica."}, "texto": "Anote durante a conversa e compare depois, pelos mesmos critérios.", "acao": "Combine a escala de notas antes da primeira entrevista."}, {"tipo": "fechamento", "titulo": "Contrate por *fatos*, não por simpatia.", "texto": "Roteiro igual para todos, perguntas sobre o passado e critérios combinados antes.", "cta": "Salve para a próxima entrevista.", "fontes": "Sackett e colegas (2022), via HumRRO · Senior (2025) · Serasa Experian (mai/2026)."}], "legenda": "O currículo mostra o que a pessoa fez. Estas perguntas mostram como ela faz.\n\nNa entrevista, é comum sair com uma boa impressão e pouca informação. A entrevista por competências muda isso: em vez de perguntar o que o candidato faria, você pede que ele conte o que já fez, com contexto, ação e resultado.\n\nNão é só uma preferência minha. Numa revisão de estudos sobre seleção publicada em 2022 por Paul Sackett e colegas, a entrevista estruturada apareceu como o método que melhor previu o desempenho no trabalho, à frente de testes de conhecimento e de capacidade cognitiva.\n\nNo carrossel, mostro como montar o roteiro: comece pelas competências da vaga, troque perguntas hipotéticas por pedidos de exemplo, peça a história completa e avalie todos pelos mesmos critérios.\n\nSalve para a próxima entrevista.", "hashtags": "#recrutamentoeselecao #entrevistadeemprego #gestaodepessoas #rh #contratacao", "alt": "Capa: caderno aberto e caneta sobre uma mesa de reunião, perto de uma janela, com o título 'O currículo mostra o que fez. A entrevista, como'.", "fontes": [{"titulo": "HumRRO, 27/09/2022: Sackett, Zhang, Berry e Lievens (2022), revisão de validade em seleção", "url": "https://www.humrro.org/blog/is-cognitive-ability-the-best-predictor-of-job-performance-new-research-says-its-time-to-think-again/"}, {"titulo": "Senior, 07/02/2025 (atualizado em 03/04/2025): entrevista por competências", "url": "https://www.senior.com.br/blog/entrevista-por-competencias"}, {"titulo": "Serasa Experian, 27/05/2026: entrevista por competência", "url": "https://www.serasaexperian.com.br/carreiras/blog-carreiras/entrevista-por-competencia/"}]}
+{
+  "data": "2026-12-07",
+  "hora": "18:00",
+  "formato": "carrossel",
+  "publico": "empresas",
+  "tema": "Entrevista por competências: perguntas que revelam mais que o currículo",
+  "foto": {
+    "busca": "open notebook and pen on meeting table near window",
+    "alt": "Caderno aberto e caneta sobre uma mesa de reunião, perto de uma janela",
+    "escolhida": {
+      "fonte": "unsplash",
+      "id": "lJc44o_I1hg",
+      "autor": "X F",
+      "link": "https://unsplash.com/photos/sunlight-streams-through-a-barred-window-into-a-dark-room-lJc44o_I1hg"
+    }
+  },
+  "telas": [
+    {
+      "tipo": "capa",
+      "titulo": "O currículo mostra o que fez. A entrevista, *como*.",
+      "subtitulo": "Perguntas por competências para decidir com fatos, não com impressão.",
+      "posicao": "center"
+    },
+    {
+      "tipo": "numero",
+      "num": "01",
+      "titulo": "Estrutura prevê melhor",
+      "destaque": "1º",
+      "complemento": "lugar entre os métodos",
+      "legenda": "Entrevista estruturada · revisão de Sackett e colegas (2022)",
+      "texto": "Numa revisão de estudos de seleção, a entrevista estruturada foi o método que melhor previu o desempenho.",
+      "acao": "Use o mesmo roteiro e os mesmos critérios para todos."
+    },
+    {
+      "tipo": "esquema",
+      "num": "02",
+      "titulo": "Comece pela vaga",
+      "nos": [
+        "Vaga",
+        "Competências-chave",
+        "Perguntas"
+      ],
+      "destaque": "Poucas competências, bem definidas",
+      "texto": "Defina o que a função exige antes de escrever as perguntas. Uma lista longa demais dispersa a avaliação."
+    },
+    {
+      "tipo": "comparativo",
+      "num": "03",
+      "titulo": "Troque a pergunta",
+      "a": {
+        "rotulo": "Hipotética",
+        "itens": [
+          "“Como você lidaria com um conflito?”",
+          "Pede uma opinião"
+        ]
+      },
+      "b": {
+        "rotulo": "Por competência",
+        "itens": [
+          "“Conte um conflito que você resolveu.”",
+          "Pede um fato real"
+        ]
+      },
+      "texto": "Perguntar sobre o passado mostra o que a pessoa já fez, não o que acha que faria."
+    },
+    {
+      "tipo": "linha_tempo",
+      "num": "04",
+      "titulo": "Peça a história completa",
+      "passos": [
+        {
+          "quando": "Situação",
+          "texto": "Qual era o contexto?"
+        },
+        {
+          "quando": "Tarefa",
+          "texto": "O que cabia a você?"
+        },
+        {
+          "quando": "Ação",
+          "texto": "O que você fez?"
+        },
+        {
+          "quando": "Resultado",
+          "texto": "O que mudou depois?"
+        }
+      ],
+      "texto": "Se a resposta vier no plural, pergunte qual foi a parte da pessoa."
+    },
+    {
+      "tipo": "riscados",
+      "num": "05",
+      "titulo": "Perguntas que revelam",
+      "rotulo_evitar": "Evite",
+      "rotulo_usar": "Pergunte",
+      "evitar": [
+        "Quais são seus pontos fortes?",
+        "Trabalha bem sob pressão?",
+        "Onde se vê em cinco anos?"
+      ],
+      "usar": [
+        "Conte um prazo apertado que cumpriu.",
+        "Fale de um erro e do que fez depois.",
+        "Descreva algo que aprendeu rápido."
+      ],
+      "texto": "Pergunta fechada gera resposta pronta. Pedido de exemplo gera fato."
+    },
+    {
+      "tipo": "antes_depois",
+      "num": "06",
+      "titulo": "Avalie com critério",
+      "antes": {
+        "rotulo": "Impressão",
+        "texto": "“Gostei dele, parece proativo.”"
+      },
+      "depois": {
+        "rotulo": "Evidência",
+        "texto": "Nota por competência, com o exemplo que a justifica."
+      },
+      "texto": "Anote durante a conversa e compare depois, pelos mesmos critérios.",
+      "acao": "Combine a escala de notas antes da primeira entrevista."
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Contrate por *fatos*, não por simpatia.",
+      "texto": "Roteiro igual para todos, perguntas sobre o passado e critérios combinados antes.",
+      "cta": "Salve para a próxima entrevista.",
+      "fontes": "Sackett e colegas (2022), via HumRRO · Senior (2025) · Serasa Experian (mai/2026)."
+    }
+  ],
+  "legenda": "O currículo mostra o que a pessoa fez. Estas perguntas mostram como ela faz.\n\nNa entrevista, é comum sair com uma boa impressão e pouca informação. A entrevista por competências muda isso: em vez de perguntar o que o candidato faria, você pede que ele conte o que já fez, com contexto, ação e resultado.\n\nNão é só uma preferência minha. Numa revisão de estudos sobre seleção publicada em 2022 por Paul Sackett e colegas, a entrevista estruturada apareceu como o método que melhor previu o desempenho no trabalho, à frente de testes de conhecimento e de capacidade cognitiva.\n\nNo carrossel, mostro como montar o roteiro: comece pelas competências da vaga, troque perguntas hipotéticas por pedidos de exemplo, peça a história completa e avalie todos pelos mesmos critérios.\n\nSalve para a próxima entrevista.",
+  "hashtags": "#recrutamentoeselecao #entrevistadeemprego #gestaodepessoas #rh #contratacao",
+  "alt": "Capa: caderno aberto e caneta sobre uma mesa de reunião, perto de uma janela, com o título 'O currículo mostra o que fez. A entrevista, como'.",
+  "fontes": [
+    {
+      "titulo": "HumRRO, 27/09/2022: Sackett, Zhang, Berry e Lievens (2022), revisão de validade em seleção",
+      "url": "https://www.humrro.org/blog/is-cognitive-ability-the-best-predictor-of-job-performance-new-research-says-its-time-to-think-again/"
+    },
+    {
+      "titulo": "Senior, 07/02/2025 (atualizado em 03/04/2025): entrevista por competências",
+      "url": "https://www.senior.com.br/blog/entrevista-por-competencias"
+    },
+    {
+      "titulo": "Serasa Experian, 27/05/2026: entrevista por competência",
+      "url": "https://www.serasaexperian.com.br/carreiras/blog-carreiras/entrevista-por-competencia/"
+    }
+  ]
+}
