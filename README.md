@@ -3,6 +3,9 @@
 Operação 100% autônoma dos carrosséis e posts do perfil de RH da Luana Buzolin: pesquisa, texto, arte e publicação,
 sem aprovação humana. Reels ficam com a agência e não passam por aqui. Mesma arquitetura do projeto Acta Dei.
 
+**Semana padrão (desde 07/12/2026): 2 posts, nos picos.** Segunda 18h para empresas e quarta 18h para profissionais,
+em carrossel; a cada duas semanas um deles é Mito ou verdade, alternando o público.
+
 ## Como funciona
 
 | Quando | Quem | O quê |
@@ -10,8 +13,8 @@ sem aprovação humana. Reels ficam com a agência e não passam por aqui. Mesma
 | Domingo | Tarefa agendada do Cowork (Sonnet) | Mantém o cronograma (Claude Sheet) com 4 semanas à frente (`scripts/PROMPT_CRONOGRAMA.md`) |
 | Domingo | Tarefa agendada do Cowork (Opus) | Pesquisa e grava os `post.json` da semana em `posts/AAAA-MM-DD/` (`scripts/PROMPT_PACOTE_SEMANAL.md`) |
 | Logo após o commit | GitHub Actions `build.yml` | Busca a foto da capa no Unsplash (`scripts/foto.py`, com filtro de texto) e gera os cards JPEG 1080×1350 (`scripts/render.py`) |
-| Seg, ter, qui 17:52 e sex 11:52 | Tarefas agendadas do Cowork (Haiku) | Gravam `gatilho/publicar.txt`, o que dispara a publicação |
-| Na hora do post | GitHub Actions `publish.yml` | Publica pela API do Instagram (`scripts/publish.py`); crons de reserva às 18:06, 12:06 e 19:36 |
+| Seg e qua 17:52 | Tarefa agendada do Cowork (Haiku) | Grava `gatilho/publicar.txt`, o que dispara a publicação |
+| Na hora do post | GitHub Actions `publish.yml` | Publica pela API do Instagram (`scripts/publish.py`); crons de reserva (o das 19:36 roda de seg a sex e cobre a quarta); em dia sem post, não fazem nada |
 | Toda segunda | GitHub Actions `refresh-token.yml` | Renova o token do Instagram |
 
 As imagens ficam públicas pelo GitHub Pages (a Meta baixa o JPEG na hora de publicar).
