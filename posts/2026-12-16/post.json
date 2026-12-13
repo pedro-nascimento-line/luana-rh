@@ -1,0 +1,139 @@
+{
+  "data": "2026-12-16",
+  "hora": "18:00",
+  "formato": "carrossel",
+  "publico": "profissionais",
+  "tema": "Use dezembro para sair na frente nas contratações de janeiro",
+  "foto": {
+    "busca": "blank notebook and pen on wooden desk with warm string lights in background",
+    "alt": "Caderno em branco e caneta sobre uma mesa de madeira, com pequenas luzes de festa ao fundo"
+  },
+  "telas": [
+    {
+      "tipo": "capa",
+      "titulo": "Quem se prepara em dezembro sai na *frente* em janeiro.",
+      "subtitulo": "Um plano simples para usar as festas a seu favor e chegar pronto ao começo do ano.",
+      "posicao": "center"
+    },
+    {
+      "tipo": "numero",
+      "num": "01",
+      "titulo": "Janeiro volta a contratar",
+      "destaque": "2,2 mi",
+      "complemento": "admissões em janeiro",
+      "legenda": "Contra 1,5 milhão em dezembro de 2025 · Novo Caged/MTE",
+      "texto": "Dezembro costuma ter queda no saldo de empregos formais. Em janeiro de 2026, as admissões voltaram a subir.",
+      "acao": "Use dezembro para se preparar, não para esperar."
+    },
+    {
+      "tipo": "comparativo",
+      "num": "02",
+      "titulo": "Currículo com a cara da vaga",
+      "a": {
+        "rotulo": "Versão única",
+        "itens": [
+          "Mesmo texto para todas as vagas",
+          "Só a lista de tarefas"
+        ]
+      },
+      "b": {
+        "rotulo": "Versão ajustada",
+        "itens": [
+          "Termos do próprio anúncio",
+          "Resultados e cursos deste ano"
+        ]
+      },
+      "texto": "Separe três anúncios da sua área e compare com o seu currículo. O que a vaga pede precisa aparecer."
+    },
+    {
+      "tipo": "esquema",
+      "num": "03",
+      "titulo": "Reative seus contatos",
+      "nos": [
+        "Lista de contatos",
+        "Mensagem de fim de ano",
+        "Pedido de indicação"
+      ],
+      "destaque": "Diga com clareza que tipo de vaga você procura",
+      "texto": "As mensagens de festas abrem espaço para retomar conversas. Sem cobrar, só avisando que você está em busca."
+    },
+    {
+      "tipo": "antes_depois",
+      "num": "04",
+      "titulo": "Não pare a busca agora",
+      "antes": {
+        "rotulo": "Esperar",
+        "texto": "Deixar tudo para depois das festas."
+      },
+      "depois": {
+        "rotulo": "Seguir",
+        "texto": "Responder às vagas abertas e falar direto com o RH."
+      },
+      "texto": "Muitas empresas pausam seleções no fim do ano, mas não todas. Recrutadores dizem que o RH recebe menos currículos nesta época."
+    },
+    {
+      "tipo": "linha_tempo",
+      "num": "05",
+      "titulo": "Seu plano até janeiro",
+      "passos": [
+        {
+          "quando": "Até o Natal",
+          "texto": "Currículo e perfil profissional revisados."
+        },
+        {
+          "quando": "Entre as festas",
+          "texto": "Lista de empresas e contatos retomados."
+        },
+        {
+          "quando": "Primeira semana de janeiro",
+          "texto": "Rotina diária de busca e candidaturas."
+        }
+      ],
+      "texto": "Em janeiro, a resposta pode levar semanas. Quem se candidata cedo entra antes nos processos."
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Dezembro é *preparo*, não pausa.",
+      "texto": "Quem chega a janeiro com currículo, lista e contatos em dia começa o ano já dentro dos processos.",
+      "cta": "Compartilhe com quem vai procurar emprego.",
+      "fontes": "Novo Caged/MTE, via Agência Gov e Reuters (jan e mar/2026) · Fast Company Brasil (jan e fev/2026) · Seu Dinheiro (dez/2025) · FDR (jan/2026) · Portal Contábeis (dez/2023)."
+    }
+  ],
+  "legenda": "Quem atualiza o currículo em dezembro sai na frente em janeiro.\n\nMuita gente deixa a busca de emprego para depois das festas. Descansar é importante, mas dezembro é um bom momento para preparar o terreno. O saldo de empregos formais costuma cair em dezembro, e as contratações voltam com força no começo do ano. Pelo Novo Caged, do Ministério do Trabalho e Emprego, foram 2,2 milhões de admissões com carteira em janeiro de 2026, contra 1,5 milhão em dezembro de 2025.\n\nQuem chega a janeiro com o currículo ajustado, uma lista de empresas e os contatos retomados entra nos processos logo no início, enquanto muita gente ainda está se organizando.\n\nNo carrossel, deixo um plano simples: como ajustar o currículo para cada vaga, como usar as mensagens de fim de ano para reativar contatos e uma rotina para a primeira semana de janeiro.\n\nCompartilhe com quem vai procurar emprego.",
+  "hashtags": "#procurandoemprego #curriculo #carreira #empregabilidade #mercadodetrabalho",
+  "alt": "Capa: caderno em branco e caneta sobre uma mesa de madeira, com pequenas luzes de festa ao fundo, e o título 'Quem se prepara em dezembro sai na frente em janeiro'.",
+  "fontes": [
+    {
+      "titulo": "Agência Gov, 03/03/2026: Novo Caged de janeiro de 2026",
+      "url": "https://agenciagov.ebc.com.br/noticias/202603/brasil-gera-mais-de-112-mil-empregos-formais-em-janeiro"
+    },
+    {
+      "titulo": "Reuters via Money Times, 29/01/2026: Novo Caged de dezembro de 2025",
+      "url": "https://www.moneytimes.com.br/brasil-fecha-618-mil-vagas-formais-em-dezembro-mas-termina-ano-com-saldo-positivo/"
+    },
+    {
+      "titulo": "Agência Gov, 29/01/2026: Novo Caged, balanço de 2025",
+      "url": "https://agenciagov.ebc.com.br/noticias/202601/novo-caged-brasil-encerra-2025-com-saldo-positivo-de-1-27-milhao-de-empregos-formais"
+    },
+    {
+      "titulo": "Fast Company Brasil, 09/02/2026: melhores meses para procurar emprego",
+      "url": "https://fastcompanybrasil.com/worklife/quais-sao-os-melhores-meses-para-procurar-emprego/"
+    },
+    {
+      "titulo": "Fast Company Brasil, 19/01/2026: dicas para o currículo",
+      "url": "https://fastcompanybrasil.com/worklife/ano-novo-emprego-novo-confira-5-dicas-para-montar-o-curriculo-perfeito/"
+    },
+    {
+      "titulo": "Seu Dinheiro, 16/12/2025: buscar trabalho antes do ano acabar",
+      "url": "https://www.seudinheiro.com/2025/carreiras/nao-deixe-para-2026-o-que-voce-pode-conseguir-agora-as-vantagens-de-seguir-em-busca-de-trabalho-antes-do-ano-acabar-isbl/"
+    },
+    {
+      "titulo": "FDR, 18/01/2026: emprego em janeiro",
+      "url": "https://fdr.com.br/carreiras/vagas-de-emprego/emprego-em-janeiro-veja-5-dicas-para-conquistar-uma-vaga-enquanto-todos-estao-de-ferias/"
+    },
+    {
+      "titulo": "Portal Contábeis, 10/12/2023: melhor período para procurar emprego",
+      "url": "https://www.contabeis.com.br/noticias/62726/carreira-qual-o-melhor-periodo-para-procurar-emprego/"
+    }
+  ]
+}
