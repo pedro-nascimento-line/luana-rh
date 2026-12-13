@@ -6,7 +6,13 @@
   "tema": "Use dezembro para sair na frente nas contratações de janeiro",
   "foto": {
     "busca": "blank notebook and pen on wooden desk with warm string lights in background",
-    "alt": "Caderno em branco e caneta sobre uma mesa de madeira, com pequenas luzes de festa ao fundo"
+    "alt": "Caderno em branco e caneta sobre uma mesa de madeira, com pequenas luzes de festa ao fundo",
+    "escolhida": {
+      "fonte": "unsplash",
+      "id": "SL8yDlGHrPo",
+      "autor": "Maulik Sutariya",
+      "link": "https://unsplash.com/photos/black-smartphone-on-brown-wooden-table-SL8yDlGHrPo"
+    }
   },
   "telas": [
     {
