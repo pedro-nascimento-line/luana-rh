@@ -1,0 +1,124 @@
+{
+  "data": "2026-12-21",
+  "hora": "18:00",
+  "formato": "carrossel",
+  "publico": "empresas",
+  "tema": "Roteiro de contratações para janeiro",
+  "foto": {
+    "busca": "empty conference room long wooden table and chairs morning light",
+    "alt": "Sala de reunião vazia, com mesa comprida de madeira e cadeiras, sob a luz da manhã"
+  },
+  "telas": [
+    {
+      "tipo": "capa",
+      "titulo": "Janeiro começa *agora* para quem quer a equipe completa.",
+      "subtitulo": "Um roteiro em cinco passos para abrir o ano com vagas planejadas, não improvisadas.",
+      "posicao": "center"
+    },
+    {
+      "tipo": "esquema",
+      "num": "01",
+      "titulo": "Comece pelo plano",
+      "nos": [
+        "Metas do ano",
+        "Vagas necessárias",
+        "Prioridades"
+      ],
+      "destaque": "Ouça os gestores antes de abrir qualquer vaga",
+      "texto": "Liste quantas vagas o ano pede e quais são urgentes. Distribua as contratações em vez de abrir todas de uma vez."
+    },
+    {
+      "tipo": "comparativo",
+      "num": "02",
+      "titulo": "Perfil antes do anúncio",
+      "a": {
+        "rotulo": "Perfil vago",
+        "itens": [
+          "“Proativo e dinâmico”",
+          "Requisitos copiados de outra vaga"
+        ]
+      },
+      "b": {
+        "rotulo": "Perfil claro",
+        "itens": [
+          "Entregas esperadas nos primeiros meses",
+          "O que é obrigatório e o que é desejável"
+        ]
+      },
+      "texto": "Perfil e número de vagas definidos com antecedência evitam a escolha de última hora."
+    },
+    {
+      "tipo": "numero",
+      "num": "03",
+      "titulo": "Conte com o prazo real",
+      "destaque": "≈ 20",
+      "complemento": "dias",
+      "legenda": "Espera média entre entrevista e proposta em 2026 · Glassdoor, 374 mil avaliações de entrevistas",
+      "texto": "Em 2016, eram quase 16 dias. Hoje, a maioria das propostas leva de duas semanas a um mês.",
+      "acao": "Abra as vagas ainda em dezembro."
+    },
+    {
+      "tipo": "antes_depois",
+      "num": "04",
+      "titulo": "Olhe para quem já está aí",
+      "antes": {
+        "rotulo": "Do zero",
+        "texto": "Anunciar toda vaga para fora, sem olhar para dentro."
+      },
+      "depois": {
+        "rotulo": "Da casa",
+        "texto": "Avaliar primeiro temporários e pessoas da equipe que já mostraram resultado."
+      },
+      "texto": "Quem fez bem a temporada já conhece a rotina e a equipe.",
+      "acao": "Antes de anunciar, pergunte aos gestores quem eles indicariam."
+    },
+    {
+      "tipo": "linha_tempo",
+      "num": "05",
+      "titulo": "As etapas até fevereiro",
+      "passos": [
+        {
+          "quando": "Dezembro",
+          "texto": "Plano, perfis e anúncios prontos."
+        },
+        {
+          "quando": "Janeiro, 1ª quinzena",
+          "texto": "Entrevistas e propostas."
+        },
+        {
+          "quando": "Janeiro, 2ª quinzena",
+          "texto": "Integração de quem entrou."
+        }
+      ],
+      "texto": "Abrir a vaga só em janeiro pode empurrar a chegada da pessoa para fevereiro."
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Vaga planejada em dezembro é *equipe* completa em janeiro.",
+      "texto": "Plano, perfil claro, prazo realista e um olhar para dentro da empresa.",
+      "cta": "Salve o roteiro.",
+      "fontes": "Glassdoor, via Fast Company Brasil (dez/2026) · Gi Group Holding, via Estado de Minas (nov/2026) · Senior (2022) · Bem Paraná (nov/2025)."
+    }
+  ],
+  "legenda": "Janeiro começa agora para quem quer a equipe completa.\n\nTodo começo de ano é parecido: as metas chegam, as vagas abrem com pressa e a contratação vira improviso. Só que um processo seletivo leva tempo. Num levantamento do Glassdoor com 374 mil avaliações de entrevistas, a espera média entre a entrevista e a proposta passou de quase 16 dias, em 2016, para cerca de 20 dias em 2026 (via Fast Company Brasil, dezembro de 2026). Quem abre a vaga só em janeiro corre o risco de ver a pessoa chegar em fevereiro.\n\nNo carrossel, deixo o roteiro que eu seguiria nesta última semana do ano: definir as vagas com os gestores, escrever o perfil antes do anúncio, contar com o prazo real, olhar para quem já está na casa e organizar as etapas até o fim de janeiro.\n\nSalve o roteiro e leve para a reunião de planejamento.",
+  "hashtags": "#rh #recrutamentoeselecao #gestaodepessoas #contratacao #planejamento",
+  "alt": "Capa: sala de reunião vazia, com mesa comprida de madeira e cadeiras sob a luz da manhã, e o título 'Janeiro começa agora para quem quer a equipe completa'.",
+  "fontes": [
+    {
+      "titulo": "Fast Company Brasil, 18/12/2026: a espera entre a entrevista e a oferta ficou 26% maior em 10 anos (Glassdoor)",
+      "url": "https://fastcompanybrasil.com/worklife/a-espera-entre-a-entrevista-e-a-oferta-de-emprego-ficou-26-maior-em-10-anos/"
+    },
+    {
+      "titulo": "Estado de Minas, 18/11/2026: contratações de fim de ano exigem planejamento (Gi Group Holding)",
+      "url": "https://www.em.com.br/mundo-corporativo/2026/11/7540615-contratacoes-de-fim-de-ano-exigem-planejamento.html"
+    },
+    {
+      "titulo": "Senior, 10/06/2022 (atualizado em 10/02/2023): plano de contratação",
+      "url": "https://www.senior.com.br/blog/4-dicas-valiosas-para-ter-sucesso-em-um-plano-de-contratacao"
+    },
+    {
+      "titulo": "Bem Paraná, 22/11/2025: dezembro como mês-chave para contratações",
+      "url": "https://www.bemparana.com.br/noticias/economia/dezembro-ganha-forca-como-mes-chave-para-contratacoes-veja-a-razao/"
+    }
+  ]
+}

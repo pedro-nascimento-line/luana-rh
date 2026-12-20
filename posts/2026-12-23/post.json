@@ -1,0 +1,114 @@
+{
+  "data": "2026-12-23",
+  "hora": "18:00",
+  "formato": "carrossel",
+  "publico": "profissionais",
+  "tema": "Como se preparar para pedir aumento ou promoção no começo do ano",
+  "foto": {
+    "busca": "hands arranging blank sticky notes on wooden table",
+    "alt": "Mãos organizando bilhetes adesivos em branco sobre uma mesa de madeira"
+  },
+  "telas": [
+    {
+      "tipo": "capa",
+      "titulo": "Quer pedir aumento em janeiro? Comece pela *lista*.",
+      "subtitulo": "A conversa começa agora, com o registro do que você entregou neste ano.",
+      "posicao": "center"
+    },
+    {
+      "tipo": "comparativo",
+      "num": "01",
+      "titulo": "Entregas, não tarefas",
+      "a": {
+        "rotulo": "Tarefa",
+        "itens": [
+          "“Cuidei dos relatórios”",
+          "“Atendi clientes”"
+        ]
+      },
+      "b": {
+        "rotulo": "Entrega",
+        "itens": [
+          "“Reduzi o tempo do fechamento”",
+          "“Assumi a carteira de um colega”"
+        ]
+      },
+      "texto": "Anote o que mudou por causa do seu trabalho e o que você faz hoje além do cargo original.",
+      "acao": "Reserve uma hora nas festas para montar a sua lista."
+    },
+    {
+      "tipo": "linha_tempo",
+      "num": "02",
+      "titulo": "Escolha o momento",
+      "passos": [
+        {
+          "quando": "Depois de uma entrega",
+          "texto": "O resultado ainda está fresco."
+        },
+        {
+          "quando": "Antes de o orçamento fechar",
+          "texto": "Ainda cabe o seu pedido."
+        },
+        {
+          "quando": "Na avaliação de desempenho",
+          "texto": "Carreira já está na pauta."
+        }
+      ],
+      "texto": "Evite épocas de crise na empresa. E marque uma conversa só para isso."
+    },
+    {
+      "tipo": "riscados",
+      "num": "03",
+      "titulo": "Ensaie o que dizer",
+      "rotulo_evitar": "Evite",
+      "rotulo_usar": "Diga",
+      "evitar": [
+        "“Minhas contas aumentaram.”",
+        "“Fulano ganha mais.”",
+        "“Ou aumenta, ou eu saio.”"
+      ],
+      "usar": [
+        "“Estas foram minhas entregas.”",
+        "“Meu trabalho cresceu assim.”",
+        "“Quero crescer aqui.”"
+      ],
+      "texto": "Ensaie com alguém de confiança. Fale de resultados, não de necessidades pessoais."
+    },
+    {
+      "tipo": "esquema",
+      "num": "04",
+      "titulo": "Se a resposta for não",
+      "nos": [
+        "O que falta?",
+        "Metas combinadas",
+        "Nova data"
+      ],
+      "destaque": "Registre o que foi combinado",
+      "texto": "Um não hoje pode virar um plano. Saia da conversa com critérios claros e um prazo para retomar."
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Aumento se *prepara* antes de se pedir.",
+      "texto": "Lista de entregas, momento certo e conversa ensaiada. Comece nas festas, com calma.",
+      "cta": "Salve para montar sua lista.",
+      "fontes": "Forbes Brasil (mar/2025) · Serasa Experian (out/2026) · InvestNews (jun/2023)."
+    }
+  ],
+  "legenda": "Quer pedir aumento em janeiro? A conversa começa agora, com a lista do que você entregou.\n\nSemana de Natal pede leveza, então este é curto. Mas vale usar a pausa das festas para olhar o ano com calma: quais projetos você tocou, o que melhorou por causa do seu trabalho e que responsabilidades novas assumiu.\n\nÉ esse registro que sustenta o pedido. Os guias de carreira da Forbes Brasil (março de 2025) e da Serasa Experian (outubro de 2026) vão na mesma linha: fale de resultados e do quanto o seu trabalho cresceu, e deixe de fora custo de vida, comparação com colegas e ameaça de sair.\n\nNo carrossel, mostro como transformar tarefas em entregas, qual o melhor momento para pedir, o que dizer e o que fazer se a resposta for não.\n\nSalve para montar sua lista. Boas festas!",
+  "hashtags": "#aumentodesalario #promocao #carreira #desenvolvimentoprofissional #trabalho",
+  "alt": "Capa: mãos organizando bilhetes adesivos em branco sobre uma mesa de madeira, com o título 'Quer pedir aumento em janeiro? Comece pela lista'.",
+  "fontes": [
+    {
+      "titulo": "Forbes Brasil, 26/03/2025: 5 passos para pedir um aumento de salário",
+      "url": "https://forbes.com.br/carreira/2025/03/5-passos-para-pedir-e-conseguir-um-aumento-de-salario/"
+    },
+    {
+      "titulo": "Serasa Experian, 16/10/2026: como pedir aumento de salário",
+      "url": "https://www.serasaexperian.com.br/carreiras/blog-carreiras/como-pedir-aumento-de-salario/"
+    },
+    {
+      "titulo": "InvestNews, 25/06/2023: como pedir aumento de salário",
+      "url": "https://investnews.com.br/economia/como-pedir-aumento-de-salario/"
+    }
+  ]
+}
