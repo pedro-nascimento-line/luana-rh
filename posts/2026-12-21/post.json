@@ -6,7 +6,13 @@
   "tema": "Roteiro de contratações para janeiro",
   "foto": {
     "busca": "empty conference room long wooden table and chairs morning light",
-    "alt": "Sala de reunião vazia, com mesa comprida de madeira e cadeiras, sob a luz da manhã"
+    "alt": "Sala de reunião vazia, com mesa comprida de madeira e cadeiras, sob a luz da manhã",
+    "escolhida": {
+      "fonte": "unsplash",
+      "id": "ULh0i2txBCY",
+      "autor": "Pawel Chu",
+      "link": "https://unsplash.com/photos/long-table-with-eiffel-chair-inside-room-ULh0i2txBCY"
+    }
   },
   "telas": [
     {

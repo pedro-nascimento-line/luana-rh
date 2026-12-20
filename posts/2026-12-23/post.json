@@ -6,7 +6,13 @@
   "tema": "Como se preparar para pedir aumento ou promoção no começo do ano",
   "foto": {
     "busca": "hands arranging blank sticky notes on wooden table",
-    "alt": "Mãos organizando bilhetes adesivos em branco sobre uma mesa de madeira"
+    "alt": "Mãos organizando bilhetes adesivos em branco sobre uma mesa de madeira",
+    "escolhida": {
+      "fonte": "unsplash",
+      "id": "4lJE9eNeCYo",
+      "autor": "Sasun Bughdaryan",
+      "link": "https://unsplash.com/photos/hands-crumpling-paper-on-a-wooden-desk-4lJE9eNeCYo"
+    }
   },
   "telas": [
     {
