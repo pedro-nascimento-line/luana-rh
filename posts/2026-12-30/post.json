@@ -1,0 +1,43 @@
+{
+  "data": "2026-12-30",
+  "hora": "18:00",
+  "formato": "post",
+  "publico": "profissionais",
+  "tema": "Mito ou verdade: no aviso prévio trabalhado, você pode faltar 7 dias",
+  "foto": null,
+  "telas": [
+    {
+      "tipo": "mito_verdade",
+      "afirmacao": "No aviso prévio trabalhado, dá para faltar 7 dias sem desconto.",
+      "veredito": "Verdade",
+      "explicacao": "Se a empresa dispensou, você escolhe: sair 2 horas mais cedo por dia ou faltar 7 dias corridos. Salário integral nos dois casos.",
+      "base": "CLT, art. 488, caput e parágrafo único (incluído pela Lei 7.093/1983).",
+      "cta": "Compartilhe com quem está passando por isso."
+    }
+  ],
+  "legenda": "Foi dispensado e vai cumprir aviso prévio. Dá para faltar 7 dias?\n\nVerdade. Quando a dispensa parte da empresa, o art. 488 da CLT reduz a jornada do aviso trabalhado em 2 horas por dia, sem desconto no salário. E o parágrafo único, incluído pela Lei 7.093/1983, dá uma alternativa: trabalhar o horário completo e faltar 7 dias corridos, também com salário integral.\n\nA escolha é sua, não da empresa. Avise com antecedência qual opção prefere e combine as datas por escrito. A lei fala em 7 dias corridos, sem dizer quais.\n\nE não é detalhe: numa decisão da 5ª Turma do Tribunal Superior do Trabalho, citada pelo Tribunal Pleno em agosto de 2025, ficou entendido que, sem a folga dos 7 dias, o aviso é nulo e precisa ser pago como indenização.\n\nUm cuidado: a regra vale para quem foi dispensado. Se foi você quem pediu demissão, ela não se aplica.\n\nPara fechar o ano bem informado: se você está nessa situação, confira antes de assinar qualquer papel.\n\nCompartilhe com quem está passando por isso.",
+  "hashtags": "#avisoprevio #direitostrabalhistas #clt #carreira #demissao",
+  "alt": "Card com a frase 'No aviso prévio trabalhado, dá para faltar 7 dias sem desconto' e a resposta: verdade.",
+  "fontes": [
+    {
+      "titulo": "Lei 7.093/1983, publicação original (Câmara dos Deputados)",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7093-25-abril-1983-356777-publicacaooriginal-1-pl.html"
+    },
+    {
+      "titulo": "Lei 7.093/1983, dados da norma: não consta revogação expressa (Câmara dos Deputados)",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7093-25-abril-1983-356777-norma-pl.html"
+    },
+    {
+      "titulo": "TST, Tribunal Pleno, acórdão de 25/08/2025 (RR 0000280-61.2024.5.09.0322), com precedente da 5ª Turma sobre o art. 488",
+      "url": "https://portal.trt3.jus.br/internet/jurisprudencia/incidentes-suscitados-irr-iac-arginc-tst/downloads/tema-227-acordao-publicado-03-09-2025.pdf"
+    },
+    {
+      "titulo": "Sólides, 06/02/2024 (atualizado em 15/09/2026): aviso prévio trabalhado",
+      "url": "https://solides.com.br/blog/aviso-previo-trabalhado/"
+    },
+    {
+      "titulo": "Aurum, CLT arts. 487 a 491 (atualizado em 18/05/2025)",
+      "url": "https://www.aurum.com.br/blog/clt-comentado/art-487-a-491-clt"
+    }
+  ]
+}
