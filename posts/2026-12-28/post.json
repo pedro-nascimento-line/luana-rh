@@ -6,7 +6,13 @@
   "tema": "Indicadores de pessoas para fechar o ano: rotatividade, tempo de contratação e ausências",
   "foto": {
     "busca": "wooden desk with closed notebook and coffee cup in empty office",
-    "alt": "Mesa de madeira com um caderno fechado e uma xícara de café num escritório vazio"
+    "alt": "Mesa de madeira com um caderno fechado e uma xícara de café num escritório vazio",
+    "escolhida": {
+      "fonte": "unsplash",
+      "id": "Ee2T73VlRsw",
+      "autor": "engin akyurt",
+      "link": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk-Ee2T73VlRsw"
+    }
   },
   "telas": [
     {
